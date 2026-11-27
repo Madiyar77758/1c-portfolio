@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Контрагенты" id="4e5aef0d-7767-4621-a922-2eb3325598fd" configVersion="0ca1a034e9cf9ba9c31a14fcb129ed60b9082a4f"/>
+		<Metadata name="Catalog.Номенклатура" id="aec2183e-c73b-4e1e-adcb-84bc3f371723" configVersion="507667678155bc0554ce2f090685cac41006d8fa">
+			<Metadata name="Catalog.Номенклатура.Attribute.Каспи_SKU" id="015ae78e-ed9b-48af-a9d3-2f936a5d6fec"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.Каспи_ПродаватьНаKaspi" id="87ddc434-a3c3-4774-a3c5-991dd00049aa"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.Каспи_Бренд" id="bfc71402-7ee4-4ed7-a166-25abe22949d3"/>
+		</Metadata>
+		<Metadata name="Catalog.Номенклатура.ObjectModule" id="aec2183e-c73b-4e1e-adcb-84bc3f371723.0" configVersion="5bb2a380559d415c741cae9554bbeee9dd6f6321"/>
+		<Metadata name="Catalog.Склады" id="8346a2e1-f8c9-4143-a4e8-cb5b358b6909" configVersion="baf4ddd18c0dd40603ab4657b105d2055cf09373">
+			<Metadata name="Catalog.Склады.Attribute.Каспи_КодСклада" id="e40e5684-844e-4f21-a95d-697f47de04b0"/>
+		</Metadata>
+		<Metadata name="CommonModule.Каспи_API" id="516b5440-f0ba-4b27-a532-76b92af256a1" configVersion="e84c2f0c0a6bcf5e662263d84de13d46a05d4fe5"/>
+		<Metadata name="CommonModule.Каспи_API.Module" id="516b5440-f0ba-4b27-a532-76b92af256a1.0" configVersion="c4224c00fc4163849a201877ef32c5902528803c"/>
+		<Metadata name="CommonModule.Каспи_Обмен" id="619aee3a-8374-416f-af28-0075527076f2" configVersion="d68f9cae153fa261ff233ca476a36c54213120eb"/>
+		<Metadata name="CommonModule.Каспи_Обмен.Module" id="619aee3a-8374-416f-af28-0075527076f2.0" configVersion="bafad530a66637f62240d84fd5753c0de5da5c3a"/>
+		<Metadata name="CommonModule.Каспи_Тесты" id="f3740c2c-07d4-4190-adeb-867809061fe6" configVersion="2ec670cef26d9ac5cf3c2c8b804f54b068d36f42"/>
+		<Metadata name="CommonModule.Каспи_Тесты.Module" id="f3740c2c-07d4-4190-adeb-867809061fe6.0" configVersion="9610b1c7dc9ca161884a3b22a5a1d200ace6c1ff"/>
+		<Metadata name="Configuration.КаспиМагазин" id="babdab34-91f6-4d23-aa65-2fb0a6c3525f" configVersion="099f56fba8c6462a949ecfcd388d603b54833f37"/>
+		<Metadata name="Constant.Каспи_АдресAPI" id="2d985dee-d950-4b6e-a2b4-a053ed29811f" configVersion="7d72bec71f5dda9b3e4a7337e3b3cd5346118ff3"/>
+		<Metadata name="Constant.Каспи_ИдентификаторМагазина" id="943a4ffd-51c3-446c-a0a1-c068a4adbd83" configVersion="77e80023b613c9bba85aaba6bafa6748a80e70db"/>
+		<Metadata name="Constant.Каспи_НазваниеМагазина" id="87d4e9a9-f846-4fea-ab2c-f7780aa6faca" configVersion="4979a3f114881d87627d935dd5892d0f06da756c"/>
+		<Metadata name="Constant.Каспи_ПриниматьЗаказы" id="666bff57-0a5b-4232-a6cc-6fd21381cf03" configVersion="a6fc8119d7f8273ee20ee5968caeb1a25122e688"/>
+		<Metadata name="Constant.Каспи_СкладЗаказов" id="53a90778-fb70-497b-a6d6-342ca563cdb4" configVersion="be01833a25837b1d17af622c9a6ef236b23e4150"/>
+		<Metadata name="Constant.Каспи_ТокенAPI" id="f6b3c8f1-1783-4cb5-ac59-3d3d1e68b1e5" configVersion="ee1c3ed902f6fe522ebd5dca54ebeb97e6de0264"/>
+		<Metadata name="DataProcessor.Каспи_ОбменСKaspi" id="52dfbf47-b1ae-434f-ac15-4a3cad2cd172" configVersion="3e2bc2f3f9af2289856d33b0d2754d818f4b4da4"/>
+		<Metadata name="DataProcessor.Каспи_ОбменСKaspi.Form.Форма" id="c481cec2-b18a-430d-a2ba-e60c6629a125" configVersion="ae02e4c578593e6edc31c8dc9f619b70d5f2693d"/>
+		<Metadata name="DataProcessor.Каспи_ОбменСKaspi.Form.Форма.Form" id="c481cec2-b18a-430d-a2ba-e60c6629a125.0" configVersion="a3847957238dc59cf125b658b5029155a16e0fa1"/>
+		<Metadata name="Document.РеализацияТоваров" id="3366529d-d6e4-4d89-ae3c-b42d9d2efcc8" configVersion="7716c7b00f8d03c3cc7c9e663489778fad86b94f">
+			<Metadata name="Document.РеализацияТоваров.Attribute.Каспи_ИдЗаказа" id="84c27714-12a5-4d3e-a0ef-bf0d03c3e20b"/>
+			<Metadata name="Document.РеализацияТоваров.Attribute.Каспи_НомерЗаказа" id="ed9974e6-31c9-424f-ab4f-51c5d4df38cf"/>
+		</Metadata>
+		<Metadata name="Document.РеализацияТоваров.ObjectModule" id="3366529d-d6e4-4d89-ae3c-b42d9d2efcc8.0" configVersion="b712eb2ce6841227f26a426b27071d2ab924712e"/>
+		<Metadata name="InformationRegister.Каспи_ЗаказыKaspi" id="7ec908ed-fef6-4375-a3b2-935c0c69ce65" configVersion="58e3cf6cda60eb434eee33ead8dab1e44a24b98e">
+			<Metadata name="InformationRegister.Каспи_ЗаказыKaspi.Resource.ДатаОбработки" id="05d4e501-8990-4deb-a5a8-1c15063ebdfa"/>
+			<Metadata name="InformationRegister.Каспи_ЗаказыKaspi.Dimension.ИдЗаказа" id="2274473e-f0cb-4570-a057-0d896f3d6df3"/>
+			<Metadata name="InformationRegister.Каспи_ЗаказыKaspi.Resource.Результат" id="393f1d97-14fa-4c52-a1d3-4741ff7416fc"/>
+			<Metadata name="InformationRegister.Каспи_ЗаказыKaspi.Resource.ДатаЗаказа" id="3e1e8735-fba4-4120-af45-32c5d6b31259"/>
+			<Metadata name="InformationRegister.Каспи_ЗаказыKaspi.Resource.НомерЗаказа" id="558babdf-df47-4112-aa2a-a364acfb555b"/>
+			<Metadata name="InformationRegister.Каспи_ЗаказыKaspi.Resource.Реализация" id="75b1cd96-2754-4b7a-af09-dee1d6f02d14"/>
+			<Metadata name="InformationRegister.Каспи_ЗаказыKaspi.Resource.СтатусKaspi" id="9a8fa58d-a279-4f62-ac2a-a76697ca4f1e"/>
+			<Metadata name="InformationRegister.Каспи_ЗаказыKaspi.Resource.Покупатель" id="d0c69674-0296-426a-a60b-8db8c0de31f8"/>
+			<Metadata name="InformationRegister.Каспи_ЗаказыKaspi.Resource.Сумма" id="d22a91c3-b1b3-4d5d-a47e-761ea989f75d"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="34bbcdfd-c858-4e35-a7dd-3dbec0b35ba4" configVersion="d153a68bd7c7683f81a5f02ae8308800a7f18cd5"/>
+		<Metadata name="Role.Каспи_ОбменСKaspi" id="a020dee8-e96e-4f73-aa9c-8b5728e56f5d" configVersion="f2eddaf1efaae6a210a9728a2fcb0547cec4f85a"/>
+		<Metadata name="Role.Каспи_ОбменСKaspi.Rights" id="a020dee8-e96e-4f73-aa9c-8b5728e56f5d.0" configVersion="ce25697160bbe37c3910f6454373099fbdf51053"/>
+		<Metadata name="Role.ПолныеПрава" id="76aa8556-09b4-43a4-aa40-03a6a74e3885" configVersion="9e2985ca40982b31b54f33e8f1c944e990bf70d5"/>
+		<Metadata name="Role.ПолныеПрава.Rights" id="76aa8556-09b4-43a4-aa40-03a6a74e3885.0" configVersion="18f1e2d9bec773bb624f1125e845b677ca21cb93"/>
+		<Metadata name="ScheduledJob.Каспи_ЗагрузкаЗаказов" id="28a13331-48b0-4039-aee4-1f8da3758a9c" configVersion="c508486b9922da90a79c53a7cc9c4906ccc78dda"/>
+		<Metadata name="Subsystem.Каспи_Kaspi" id="f91678f9-bb61-448d-abc4-dac829c461bb" configVersion="60a20ff531a49a5733c04c18e53dfff8b21fc732"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

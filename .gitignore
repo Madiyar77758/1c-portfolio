@@ -1,0 +1,5 @@
+# Telegram-бот пока не публикуется
+telegram/
+# Служебное
+*.log
+Thumbs.db
